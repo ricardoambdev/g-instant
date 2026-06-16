@@ -1,0 +1,15 @@
+Preciso de uma aplicação com o nome de "G Instant" que rode no vercel de forma gratuita que leia gabaritos de provas com marcações circulares usando o opencv (https://opencv.org). Vamos usar Nextjs para desenvolvimento e como banco de dados podemos usar o mongodb atlas também na versão gratuíta.
+
+O gabarito padrão deve ter 60 questões e estar abrigado em apenas uma folha.
+
+Alem do gabarito a folha deve conter um espaço para o nome do estudante e a serie e um placeholder para o logotipo da escola (Que pode ser configurado nas configurações do sistema).
+
+O sistema deve gerar o layout padrão e usar o openvc como referencia. Os gabaritos serão lidos prioritariamente usando a camera do celular, mas podemos enviar um arquivo de imagem que passou por um scanner.
+
+Me de sugestões de funcionalidades e de requisitos e em seguida começaremos o desenvolvimento.
+
+Quero que documente tudo o que fizer e crie um readme.md iremos tambem criar uma pasta docs e dá dentro criar os logs de todas as ações que realizarmos durante o desenvolvimento a partir deste prompt.
+
+O desenvolvimento deve ser por etapas, mas a aplicação deve ser o mais simples possivel. Vamos refinando conforme necessário.
+
+O gabarito deve ter 60 questões de multipla escolha com 5 opções cada, e deve ser gerado um modelo para ser lido por scanner ou por celular.
